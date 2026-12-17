@@ -5,7 +5,7 @@
 
     With the built-in MCP server, you can use custom vision LLMs to control all your connected devices, and see what is happenins any time, any where via a browser.
 
-    Feel free to [open an issue](https://github.com/scrmux/scrmux/issues) if you run into any problems.
+    Feel free to open an issue (https://github.com/scrmux/scrmux/issues) if you run into any problems.
   </Profile>
   <!-- Optional icon -->
   <Icon>https://raw.githubusercontent.com/scrmux/scrmux/refs/heads/main/public/static/favicon/logo.svg</Icon>
