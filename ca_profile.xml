@@ -1,7 +1,7 @@
 <CommunityApplications>
   <!-- Required profile -->
   <Profile>
-    Scrmux is a browser-based remote desktop & cloud gaming hub for humans and AI agents. Supports Android, Sunshine, and VNC.
+    Scrmux is a browser-based remote desktop and cloud gaming hub for humans and AI agents. Supports Android, Sunshine, and VNC.
 
     With the built-in MCP server, you can use custom vision LLMs to control all your connected devices, and see what is happenins any time, any where via a browser.
 
