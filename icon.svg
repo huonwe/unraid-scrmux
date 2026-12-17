@@ -1,15 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
-  <title id="title">Community Apps starter icon</title>
-  <desc id="desc">Replace this placeholder icon before publishing your repository.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 112 408 288">
   <defs>
-    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#2563eb" />
+    
+    <linearGradient id="grad-tr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f09a59" />
+      <stop offset="100%" stop-color="#de7449" />
     </linearGradient>
+
+    
+    <linearGradient id="grad-bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d66560" />
+      <stop offset="100%" stop-color="#b54952" />
+    </linearGradient>
+
+    
+    <linearGradient id="grad-clip" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e89e3c" />
+      <stop offset="100%" stop-color="#f7c55f" />
+    </linearGradient>
+
+    <clipPath id="clip-tr-left">
+      <rect x="150" y="128" width="62" height="190" />
+    </clipPath>
+    <clipPath id="clip-bl-right">
+      <rect x="295" y="212" width="55" height="75" />
+    </clipPath>
+
+    <mask id="mask-clip" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect x="0" y="0" width="512" height="512" fill="#fff" />
+      <rect x="68" y="212" width="264" height="172" rx="28" fill="none" stroke="#000" stroke-width="22.2" clip-path="url(#clip-bl-right)" />
+      <rect x="180" y="128" width="264" height="172" rx="28" fill="none" stroke="#000" stroke-width="22.2" clip-path="url(#clip-tr-left)" />
+    </mask>
+
+    <mask id="mask-tr" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect x="0" y="0" width="512" height="512" fill="#fff" />
+      <g transform="translate(256, 262) rotate(-38)">
+        <line x1="-65" y1="23" x2="-15" y2="23" stroke="#000" stroke-width="12.2" />
+      </g>
+    </mask>
+
+    <mask id="mask-bl" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect x="0" y="0" width="512" height="512" fill="#fff" />
+      <rect x="180" y="128" width="264" height="172" rx="28" fill="none" stroke="#000" stroke-width="22.2" />
+      <g transform="translate(256, 262) rotate(-38)">
+        <line x1="25" y1="-23" x2="80" y2="-23" stroke="#000" stroke-width="12.2" />
+      </g>
+    </mask>
   </defs>
-  <rect width="256" height="256" rx="48" fill="url(#bg)" />
-  <path d="M56 84c0-15.464 12.536-28 28-28h88c15.464 0 28 12.536 28 28v88c0 15.464-12.536 28-28 28H84c-15.464 0-28-12.536-28-28z" fill="none" stroke="#bfdbfe" stroke-width="12" />
-  <path d="M96 128h64" stroke="#e0f2fe" stroke-linecap="round" stroke-width="14" />
-  <path d="M128 96v64" stroke="#e0f2fe" stroke-linecap="round" stroke-width="14" />
-  <text x="128" y="228" fill="#dbeafe" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">REPLACE ME</text>
+
+  <rect x="68" y="212" width="264" height="172" rx="28" fill="none" stroke="url(#grad-bl)" stroke-width="22" mask="url(#mask-bl)" />
+  <rect x="180" y="128" width="264" height="172" rx="28" fill="none" stroke="url(#grad-tr)" stroke-width="22" mask="url(#mask-tr)" />
+
+  <g mask="url(#mask-clip)">
+    <g transform="translate(256, 262) rotate(-38)">
+      <path d="M -100 -23 L -112 -23 A 23 23 0 0 0 -112 23 L 116 23 A 23 23 0 0 0 116 -23 L -76 -23" fill="none" stroke="url(#grad-clip)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
 </svg>

@@ -1,24 +1,16 @@
 <CommunityApplications>
   <!-- Required profile -->
   <Profile>
-    Describe what users will find in this repository, which apps or plugins you maintain, and where they should go for support.  Markdown supported
+    Scrmux is a browser-based remote desktop & cloud gaming hub for humans and AI agents. Supports Android, Sunshine, and VNC.
+
+    With the built-in MCP server, you can use custom vision LLMs to control all your connected devices, and see what is happenins any time, any where via a browser.
+
+    Feel free to [open an issue](https://github.com/scrmux/scrmux/issues) if you run into any problems.
   </Profile>
   <!-- Optional icon -->
-  <Icon>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/icon.svg</Icon>
-  <!-- Optional web page -->
-  <WebPage>https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME</WebPage>
-  <!-- Optional support and donation links -->
-  <Forum>https://forums.unraid.net/topic/YOUR_SUPPORT_TOPIC</Forum>
-  <!-- Optional Discord link -->
-  <Discord>https://discord.gg/YOUR_INVITE_CODE</Discord>
-  <!-- Optional donation link -->
-  <DonateLink>https://github.com/sponsors/YOUR_GITHUB_USERNAME</DonateLink>
-  <!-- Optional donation text -->
-  <DonateText>Support this project</DonateText>
-  <!-- Optional photos -->
-  <Photo>URL to any photos</Photo>
-  <!-- You can add multiple photos by adding multiple <Photo> tags -->
+  <Icon>https://raw.githubusercontent.com/scrmux/scrmux/refs/heads/main/public/static/favicon/logo.svg</Icon>
+
   <!-- Optional videos -->
-  <Video>URL to any video.  Youtube URLs are recommended</Video>
+  <Video>https://www.youtube.com/watch?v=9lUeSY_OTgg</Video>
   <!-- You can add multiple videos by adding multiple <Video> tags -->
 </CommunityApplications>

@@ -1,0 +1,96 @@
+<Container version="2">
+  <!-- Delete this file if your repository does not ship Docker apps. -->
+  <Name>Scrmux</Name>
+  <Repository>dukihiroi/scrmux:latest</Repository>
+  <Registry>https://hub.docker.com/r/dukihiroi/scrmux</Registry>
+  <Network>host</Network>
+
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+
+  <!-- Optional but highly recommended: app icon -->
+  <Icon>https://raw.githubusercontent.com/scrmux/scrmux/main/public/static/favicon/android-chrome-512x512.png</Icon>
+
+  <!-- Optional theme-specific icon overrides -->
+  <!-- <Icon-black>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/icon-black.png</Icon-black> -->
+  <!-- <Icon-white>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/icon-white.png</Icon-white> -->
+  <!-- <Icon-azure>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/icon-azure.png</Icon-azure> -->
+  <!-- <Icon-gray>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/icon-gray.png</Icon-gray> -->
+  
+  <!-- NOTE: The port in the entry ALWAYS refers to the container port, not the host port-->
+  <WebUI>http://[IP]:8081</WebUI>
+
+  <!-- Plain text description -->
+  <Overview>Scrmux is a browser-based remote desktop and cloud gaming hub for humans and AI agents, supporting Android (ADB/scrcpy), Sunshine, and VNC. With the built-in MCP server, you can connect custom vision LLMs to view and control your devices anytime, anywhere in your browser.</Overview>
+
+  <!-- NOTE: Either Support or Project is REQUIRED -->
+  <!-- Support forum -->
+  <Support>https://github.com/scrmux/scrmux/issues</Support>
+  
+  <!-- Project page -->
+  <Project>https://github.com/scrmux/scrmux</Project>
+
+  <!-- Raw URL to this exact template file -->
+  <TemplateURL>https://raw.githubusercontent.com/huonwe/unraid-scrmux/main/templates/scrmux.xml</TemplateURL>
+
+  <!-- Readme first file -->
+  <ReadMe>https://raw.githubusercontent.com/scrmux/scrmux/main/README.md</ReadMe>
+
+  
+  <!-- Valid category entries can be generated from the Application Categorizer plugin available in Apps -->
+  <Category>Tools:System</Category>
+
+  <!-- Optional extra app search terms -->
+  <ExtraSearchTerms>remote desktop cloud gaming scrcpy android sunshine vnc webrtc mcp llm ai agent</ExtraSearchTerms>
+  <!-- Optional system requirements text -->
+  <Requires>
+  Accessible Android (ADB), Sunshine, or VNC devices on your network. 
+  An optional custom LLM API endpoint is needed for built-in MCP agent features. 
+  Network also is needed when running ocr translation at first time for downloading onnx model.
+  'host' network mode is required for WebRTC UDP traffic. Used UDP port range is from 52100 to 51210 by default.
+  </Requires>
+  <!-- Optional changelog text -->
+  <Changes>Initial release</Changes>
+
+  <!-- Optional date (YYYY-MM-DD or YYYY-MM-DD HH:MM:SS) -->
+  <Date>2026-12-17</Date>
+  
+  <!-- Optional: set to true if this is a beta container -->
+  <!-- <Beta>true</Beta> -->
+
+  <!-- Minimum and maximum Unraid version.-->
+  <MinVer>6.1</MinVer>
+
+  <!-- Optionally set this if this container is deprecated for all OS versions -->
+  <!-- <Deprecated>true</Deprecated> -->
+
+  <!-- Optional: deprecate starting with a specific OS version -->
+  <!-- <DeprecatedMaxVer>7.2</DeprecatedMaxVer> -->
+
+  <!-- License of the container-->
+  <License>AGPL-3.0</License>
+
+  <!-- Screenshots -->
+  <!-- You can add multiple screenshots by adding multiple <Screenshot> tags -->
+  <Screenshot>https://github.com/user-attachments/assets/72c039e4-8a2c-48f2-ba52-33232c66ed8a</Screenshot>
+  
+  <!-- Video. YouTube URLs are highly recommended -->
+  <!-- You can add multiple videos by adding multiple <Video> tags -->
+  <Video>https://www.youtube.com/watch?v=9lUeSY_OTgg</Video>
+
+  <!-- Optional release branch selectors -->
+  <!--
+  <DefaultTagDescription>Stable releases</DefaultTagDescription>
+  <Branch>
+    <Tag>main</Tag>
+    <TagDescription>Latest commits from main branch</TagDescription>
+  </Branch>
+  -->
+
+  <!-- v2 templates should define ports/paths/variables with Config entries -->
+  <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/scrmux" Mode="rw" Description="Host path for persistent Scrmux data and config files." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="LISTEN" Target="LISTEN" Default="0.0.0.0:8081" Description="Listen address and port. Use 0.0.0.0:8081 for LAN/WebUI access, or 127.0.0.1:8081 if placing behind a reverse proxy on the Unraid host." Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="TLS" Target="TLS" Default="false" Description="Enable built-in TLS (true or false). Keep false if terminating TLS at a reverse proxy or accessing over HTTP on your LAN." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="DOMAIN" Target="DOMAIN" Default="localhost" Description="Domain name for the Scrmux instance (default: localhost; update when using a custom domain or TLS)." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="DATA_DIR" Target="DATA_DIR" Default="/data" Description="Container directory for persistent data. Keep this aligned with the Appdata container path." Type="Variable" Display="advanced" Required="true" Mask="false"/>
+</Container>
