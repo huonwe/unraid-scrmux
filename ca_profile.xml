@@ -8,7 +8,7 @@
     Feel free to open an issue at https://github.com/scrmux/scrmux/issues if you run into any problems.
   </Profile>
   <!-- Optional icon -->
-  <Icon>https://raw.githubusercontent.com/scrmux/scrmux/refs/heads/main/public/static/favicon/logo.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/scrmux/scrmux/main/public/static/favicon/android-chrome-512x512.png</Icon>
 
   <!-- Optional videos -->
   <Video>https://www.youtube.com/watch?v=9lUeSY_OTgg</Video>
