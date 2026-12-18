@@ -21,7 +21,11 @@
   <WebUI>http://[IP]:8081</WebUI>
 
   <!-- Plain text description -->
-  <Overview>Scrmux is a browser-based remote desktop and cloud gaming hub for humans and AI agents, supporting Android (ADB/scrcpy), Sunshine, and VNC. With the built-in MCP server, you can connect custom vision LLMs to view and control your devices anytime, anywhere in your browser.</Overview>
+  <Overview>
+    **Live Demo:** [demo.scrmux.dev](https://demo.scrmux.dev)
+    
+    Scrmux is a browser-based remote desktop and cloud gaming hub for humans and AI agents, supporting Android (ADB/scrcpy), Sunshine, and VNC. With the built-in MCP server, you can connect custom vision LLMs to view and control your devices anytime, anywhere in your browser. 
+  </Overview>
 
   <!-- NOTE: Either Support or Project is REQUIRED -->
   <!-- Support forum -->
