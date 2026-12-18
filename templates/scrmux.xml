@@ -42,7 +42,7 @@
   
 
   <!-- Optional extra app search terms -->
-  <ExtraSearchTerms>remote desktop cloud gaming scrcpy android sunshine vnc webrtc mcp llm ai agent</ExtraSearchTerms>
+  <ExtraSearchTerms>remote desktop cloud gaming streaming scrcpy android moonlight sunshine vnc webrtc mcp llm ai agent ocr</ExtraSearchTerms>
   <!-- Optional system requirements text -->
   <Requires>
   Accessible Android (ADB), Sunshine, or VNC devices on your network. 
