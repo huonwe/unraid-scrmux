@@ -38,7 +38,8 @@
 
   
   <!-- Valid category entries can be generated from the Application Categorizer plugin available in Apps -->
-  <Category>Tools:System</Category>
+  <Category>Tools:Utilities Network:Web Productivity: AI:</Category>
+  
 
   <!-- Optional extra app search terms -->
   <ExtraSearchTerms>remote desktop cloud gaming scrcpy android sunshine vnc webrtc mcp llm ai agent</ExtraSearchTerms>
