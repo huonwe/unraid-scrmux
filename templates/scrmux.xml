@@ -49,12 +49,12 @@
   <ExtraSearchTerms>remote desktop cloud gaming streaming scrcpy android moonlight sunshine vnc webrtc mcp llm ai agent ocr</ExtraSearchTerms>
   <!-- Optional system requirements text -->
   <Requires>
-  For the best performance and compatibility, Chrome or Chromium-based browser is highly recommended
-  Accessible Android (ADB), Sunshine, or VNC devices on your network. 
-  HTTPS is required for WebCodecs decoding (websocket mode) and super-resolution.
-  An optional custom LLM API endpoint is needed for built-in MCP agent features. 
-  Network also is needed when running ocr translation at first time for downloading onnx model.
-  'host' network mode is required for WebRTC UDP traffic. Used UDP port range is from 52100 to 51210 by default.
+    Accessible Android (ADB), Sunshine, or VNC devices on your network. 
+    For the best performance and compatibility, Chrome or Chromium-based browser is highly recommended.
+    HTTPS is required for WebCodecs decoding (websocket mode) and super-resolution.
+    An optional custom LLM API endpoint is needed for built-in MCP agent features. 
+    Network also is needed when running ocr translation at first time for downloading onnx model.
+    'host' network mode is required for WebRTC UDP traffic. Used UDP port range is from 52100 to 51210 by default.
   </Requires>
   <!-- Optional changelog text -->
   <Changes>Initial release</Changes>
