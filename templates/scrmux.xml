@@ -22,9 +22,9 @@
 
   <!-- Plain text description -->
   <Overview>
-    **Live Demo:** [demo.scrmux.dev](https://demo.scrmux.dev)
-    
     Scrmux is a browser-based remote desktop and cloud gaming hub for humans and AI agents, supporting Android (ADB/scrcpy), Sunshine, and VNC. With the built-in MCP server, you can connect custom vision LLMs to view and control your devices anytime, anywhere in your browser. 
+
+    Live Demo:demo.scrmux.dev
   </Overview>
 
   <!-- NOTE: Either Support or Project is REQUIRED -->
@@ -49,6 +49,7 @@
   <ExtraSearchTerms>remote desktop cloud gaming streaming scrcpy android moonlight sunshine vnc webrtc mcp llm ai agent ocr</ExtraSearchTerms>
   <!-- Optional system requirements text -->
   <Requires>
+  For the best performance and compatibility, Chrome or Chromium-based browser is highly recommended
   Accessible Android (ADB), Sunshine, or VNC devices on your network. 
   HTTPS is required for WebCodecs decoding (websocket mode) and super-resolution.
   An optional custom LLM API endpoint is needed for built-in MCP agent features. 
